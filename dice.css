@@ -1,0 +1,24 @@
+.dice{
+    border: solis 1px black;
+}
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+}
+#roll{
+    font-size: 3em;
+    padding: 5px 25px;
+    border-radius: 10px;
+    background-color: rgb(131, 255, 131);
+    box-shadow: 2px 2px 2px rgb(26, 150, 26);
+}
+#roll:hover{
+    background-color: rgb(91, 253, 91);
+}
+#roll:active{
+    background-color: rgb(91, 253, 91);
+    transform: scale(90%);
+}
+.myLabels{
+    font-size: 3em;
+}

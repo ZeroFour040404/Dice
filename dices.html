@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Document</title>
+    <link rel="stylesheet" href="dices.css">
+    <script src="dices.js" defer></script>
+</head>
+<body>
+    <div id="container">
+        <h1 id="diceRoll">Dice Roll</h1><br>
+        <label for="numOfDice">Dice: </label>
+        <input type="number" id="numOfDice" min="1" value="1">
+        <button id="rollDice" onclick="diceRoll()">Roll Dice</button><br>
+        <div id="diceResult"></div>
+        <div id="diceImages"></div>
+    </div>
+</body>
+</html>
